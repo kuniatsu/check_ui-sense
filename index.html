@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UI SENSE CHECK — LLM BLIND TEST</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scanlines"></div>
+  <div class="noise"></div>
+
+  <!-- SCREEN 1: LLM選択 -->
+  <section id="screen-select" class="screen active">
+    <div class="screen-inner">
+      <div class="logo-block">
+        <div class="logo-eyebrow">BLIND TEST</div>
+        <h1 class="logo-title">UI<br>SENSE<br>CHECK</h1>
+        <div class="logo-sub">— LLM DESIGN BATTLE —</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-label">QUESTION 01</div>
+        <p class="prompt-text">
+          一番オシャレなUIを<br>生み出せる<br>LLMサービスはどれだと思う？
+        </p>
+        <p class="prompt-hint">あなたの推しを選べ</p>
+      </div>
+
+      <div class="llm-grid" id="llm-grid">
+        <button class="llm-btn" data-llm="chatgpt">
+          <span class="llm-icon">⬡</span>
+          <span class="llm-name">ChatGPT</span>
+          <span class="llm-maker">OpenAI</span>
+        </button>
+        <button class="llm-btn" data-llm="claude">
+          <span class="llm-icon">◈</span>
+          <span class="llm-name">Claude</span>
+          <span class="llm-maker">Anthropic</span>
+        </button>
+        <button class="llm-btn" data-llm="gemini">
+          <span class="llm-icon">◇</span>
+          <span class="llm-name">Gemini</span>
+          <span class="llm-maker">Google</span>
+        </button>
+        <button class="llm-btn" data-llm="copilot">
+          <span class="llm-icon">⬟</span>
+          <span class="llm-name">Copilot</span>
+          <span class="llm-maker">Microsoft</span>
+        </button>
+        <button class="llm-btn" data-llm="v0">
+          <span class="llm-icon">◉</span>
+          <span class="llm-name">v0</span>
+          <span class="llm-maker">Vercel</span>
+        </button>
+      </div>
+
+      <button class="cta-btn" id="btn-to-quiz" disabled>
+        <span class="cta-text">TEST START</span>
+        <span class="cta-arrow">→</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- SCREEN 2: UI比較クイズ -->
+  <section id="screen-quiz" class="screen">
+    <div class="screen-inner">
+      <div class="quiz-header">
+        <div class="quiz-label">QUESTION 02</div>
+        <p class="quiz-title">一番オシャレだと思う<br>スマホUIを選べ</p>
+        <p class="quiz-hint">どのLLMが作ったかは<span class="blink">???</span></p>
+      </div>
+
+      <div class="ui-gallery" id="ui-gallery">
+        <!-- JSで生成 -->
+      </div>
+
+      <button class="cta-btn" id="btn-to-result" disabled>
+        <span class="cta-text">ANSWER</span>
+        <span class="cta-arrow">→</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- SCREEN 3: 結果 -->
+  <section id="screen-result" class="screen">
+    <div class="screen-inner">
+      <div class="result-verdict" id="result-verdict">
+        <!-- JSで生成 -->
+      </div>
+
+      <div class="result-reveal" id="result-reveal">
+        <div class="reveal-label">ANSWER REVEAL</div>
+        <div class="reveal-grid" id="reveal-grid">
+          <!-- JSで生成 -->
+        </div>
+      </div>
+
+      <button class="cta-btn" id="btn-retry">
+        <span class="cta-text">PLAY AGAIN</span>
+        <span class="cta-arrow">↺</span>
+      </button>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
