@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LLM UI Blind Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Screen 1: LLM Selection -->
+  <div id="screen-select" class="screen active">
+    <div class="screen-inner">
+      <div class="hero-badge">BLIND TEST</div>
+      <h1 class="hero-title">
+        一番オシャレなデザインが<br>出せる LLM サービスを<br>選択してください
+      </h1>
+      <p class="hero-sub">あなたのセンスで選ぼう。でも本当に分かる？</p>
+      <div class="llm-grid">
+        <button class="llm-card" data-llm="chatgpt">
+          <span class="llm-icon">⚫</span>
+          <span class="llm-name">ChatGPT</span>
+          <span class="llm-desc">by OpenAI</span>
+        </button>
+        <button class="llm-card" data-llm="claude">
+          <span class="llm-icon">🟠</span>
+          <span class="llm-name">Claude</span>
+          <span class="llm-desc">by Anthropic</span>
+        </button>
+        <button class="llm-card" data-llm="gemini">
+          <span class="llm-icon">🔵</span>
+          <span class="llm-name">Gemini</span>
+          <span class="llm-desc">by Google</span>
+        </button>
+        <button class="llm-card" data-llm="copilot">
+          <span class="llm-icon">🟢</span>
+          <span class="llm-name">Copilot</span>
+          <span class="llm-desc">by Microsoft</span>
+        </button>
+        <button class="llm-card" data-llm="v0">
+          <span class="llm-icon">⬜</span>
+          <span class="llm-name">v0</span>
+          <span class="llm-desc">by Vercel</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Screen 2: UI Comparison -->
+  <div id="screen-compare" class="screen">
+    <div class="screen-inner">
+      <div class="compare-header">
+        <h2 class="compare-title">最もオシャレなUIはどれ？</h2>
+        <p class="compare-sub">5つのAIが生成したスマホUIです。あなたのお気に入りを選んでください</p>
+      </div>
+      <div class="phones-grid" id="phones-grid">
+        <!-- Phone mockups injected by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Screen 3: Result -->
+  <div id="screen-result" class="screen">
+    <div class="screen-inner">
+      <div id="result-content"></div>
+      <button class="retry-btn" id="retry-btn">もう一度挑戦する</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
